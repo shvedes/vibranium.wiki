@@ -41,3 +41,7 @@ For Discord, nothing else is required - the theme is applied immediately.
 
 For Spotify, on first launch you will receive a notification indicating that **Vibranium** is waiting for you to log in to your account to complete theme patching. Don’t worry - your account is safe, and the code is available [here](https://github.com/shvedes/vibranium/blob/master/extras/local/bin/spotify). After logging in, Vibranium automatically patches Spotify and restarts it. From that point on, live theming will work in Spotify.
 
+## Screenshots
+
+### Nightfox
+<img width="1920" height="1080" alt="screenshot_2025-10-24-17-42-36" src="https://github.com/user-attachments/assets/0cbcdc20-712c-4aa1-92dd-7dc09378a777" />
