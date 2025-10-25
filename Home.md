@@ -17,6 +17,8 @@ From the above, it might seem like **Vibranium** is an overly bloated setup, but
 - [**Document viewer**](https://pwmt.org/projects/zathura/)
 - [**Terminal emulator**](https://github.com/ayosec/alacritty)
 
+After installation, the set of applications will look something like [this](https://github.com/user-attachments/assets/521c1f5e-f9ae-4cb9-903a-b5b2b2d6eeca)
+
 In addition to the GUI applications mentioned above, **Vibranium** includes basic functionality such as screenshotting, screen recording (which has a very reliable fallback mechanism and if it doesn’t work, the issue is likely with your system itself, hehe), power profiles, clipboard manager (with an emoji picker), color picker and more.
 
 **Vibranium** comes with reasonable default settings and doesn’t dictate how you use your system: you can easily change keyboard shortcuts and general behavior to suit your workflow.
