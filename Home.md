@@ -47,3 +47,17 @@ git clone https://github.com/shvedes/vibranium; cd vibranium
 ```
 
 After installation and reboot, select `Hyprland (uwsm-managed)` and enter your password to start using **Vibranium**.
+
+# To Do List
+
+As mentioned above, the goal at this point is to implement the functionality. Personally, for me, everything is practically ready, but only testing and user requests will reveal what needs to be implemented. The current list includes (the list will be updated):
+
+- Automatically configure Thunar when installing **Vibranium**, including custom actions
+- Implement a simple configurable Parametric EQ based on the `libpipewire-module-parametric-equalizer` module for Pipewire
+- Ability to use and save user wallpapers for each theme, not just those that come with **Vibranium**
+- Perhaps a preconfigured shell config? For all variants (bash, zsh, fish)
+- (**Low priority | Long term**) Option to select a system profile during installation (gaming, work, coding, entertainment)
+- (**Low priority | Long term**) Use one of the [Fausto-Korpsvart's](https://github.com/Fausto-Korpsvart) themes as a template for automatic generation of GTK themes
+- (**Low priority | Long term**) Community themes, including theme generator
+- (**Low priority | Long term**) Automatic BTRFS snapshots? (unconfirmed)
+- (**Low priority | Long term**) Maybe an automatic setup of popular systems in QEMU? (Ubuntu, Fedora, Windows 10/11)
