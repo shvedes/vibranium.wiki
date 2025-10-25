@@ -58,6 +58,7 @@ As mentioned above, the goal at this point is to implement the functionality. Pe
 - Implement a simple configurable Parametric EQ based on the `libpipewire-module-parametric-equalizer` module for Pipewire
 - Ability to use and save user wallpapers for each theme, not just those that come with **Vibranium**
 - Perhaps a preconfigured shell config? For all variants (bash, zsh, fish)
+- (**Low priority | Long term**) Go app that blocks suspend while a LAN IP is reachable
 - (**Low priority | Long term**) Option to select a system profile during installation (gaming, work, coding, entertainment)
 - (**Low priority | Long term**) Use one of the [Fausto-Korpsvart's](https://github.com/Fausto-Korpsvart) themes as a template for automatic generation of GTK themes
 - (**Low priority | Long term**) Community themes, including theme generator
