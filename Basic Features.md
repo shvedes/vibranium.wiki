@@ -50,7 +50,8 @@ You can even customize the brightness adjustment settings a little. In this sect
 
 > ***Vibranium Menu > Vibranium Settings > Configure Vibranium > Recording***
 
-> [!TIP] You can start recording by activating the corresponding menu via `CTRL + ALT + R`
+> [!TIP]
+> You can start recording by activating the corresponding menu via `CTRL + ALT + R`
 
 That’s my pride and joy right there. Vibranium includes a simple built-in screen recorder - specifically, `gpu-screen-recorder`.  
 Recording settings are split into two menus: *Basic* and *Advanced*. Let’s start with *Basic*.
@@ -68,26 +69,26 @@ Now let’s move on to *Advanced*. Here you can choose:
 - **Whether to flash the screen when recording starts or stops** (see note below)
 - **In-Game FPS to record at** (see note below)
 
-> [!TIP] It is almost impossible to break it
->
+> [!TIP]
+> **It is almost impossible to break it**
 > The script behind this feature has several fallback mechanisms that allow you to record video no matter what. 
 > If, for example, you messed up the codec settings, or the file format does not support a certain codec, 
 > recording will start in fallback mode, where your CPU will be used as the encoder. 
 > After you finish recording, Vibranium will tell you that something went wrong, but the recording was saved anyway. 
 
-> [!NOTE] What are CFR and VFR?  
->
+> [!NOTE]
+> **What are CFR and VFR?**
 > - **CFR (Constant Frame Rate)**: Records at a steady rate (e.g., a solid 60 FPS). Best for editing and highly compatible.  
 > - **VFR (Variable Frame Rate)**: Adjusts the frame rate dynamically to match performance. More efficient for direct recording but can cause sync issues in some editors.
 
-> [!NOTE] Flash Effect  
->
+> [!NOTE]
+> **Flash Effect**
 > One of Vibranium’s visual touches is the flash effect. It briefly flashes the screen when a fullscreen screenshot is taken or when video recording starts or stops.  
 > This works at the color management level (a Wayland feature), so you won’t see those flashes in the recorded video or screenshot.  
 > This option is unavailable when animations are disabled.
 
-> [!NOTE] In-Game FPS  
->
+> [!NOTE]
+> **In-Game FPS**
 > Vibranium has a built-in window rule with a fairly broad regex pattern that detects as many game windows (titles/classes) as possible, applying the `game` tag to them.  
 > When this option is enabled and you start recording while a tagged game window is active, 
 > Vibranium automatically switches to a higher recording FPS (default is 60).
@@ -100,7 +101,8 @@ Now let’s move on to *Advanced*. Here you can choose:
 
 > ***Vibranium Menu > Vibranium Settings > Configure Vibranium > Night Light***
 
-> [!TIP] When active, you can adjust temperature by scrolling on the Waybar icon
+> [!TIP]
+> When active, you can adjust temperature by scrolling on the Waybar icon
 
 *Night Light* configuration is simple and bare-minimum. You can toggle tne night light itself and set the temperature.
 Temperature changes applied instantly.
@@ -109,7 +111,8 @@ Temperature changes applied instantly.
 
 > ***Vibranium Menu > Vibranium Settings > Configure Vibranium > Color Picker***
 
-> [!TIP] You can pick a color from the screen by pressing `CTRL + ALT + C`
+> [!TIP]
+> You can pick a color from the screen by pressing `CTRL + ALT + C`
 
 In this section, you can configure some settings for the *Color Picker*:
 
@@ -117,17 +120,17 @@ In this section, you can configure some settings for the *Color Picker*:
 - **Whether to reduce sensitivity when picking colors** (see note below)
 - **Whether to show the selected color in notifications** (see note below)
 
-> [!NOTE] Live preview
->
+> [!NOTE]
+> **Live preview**
 > If true, the HEX color of the pixel under the cursor will be displayed when *Color Picker* is launched
 
-> [!NOTE] Sensitivity
->
+> [!NOTE]
+> **Sensitivity**
 > If true, the cursor sensitivity will be reduced when Color Picker is launched.
 > This can be useful when you have high default sensitivity or a HiDPI monitor and need to select a specific pixel precisely.
 
-> [!NOTE] Live preview
->
+> [!NOTE]
+> **Live preview**
 > If true, a small square in the color of the selected pixel will be drawn in the body of the notification. 
 > Depends on imagemagick, which is installed by default.
 
