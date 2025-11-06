@@ -20,7 +20,7 @@ Vibranium strives to minimize mouse usage as much as possible, which is why, for
 
 For basic window management, we chose an option similar to vim navigation, but slightly different from it. To make it easier to understand, imagine that we moved `W`, `A`, `S`, `D` to the right side of the keyboard and renamed them `I`, `J`, `K`, `L`. 
 
-The key combinations in Vibranium are designed to minimize right palm travel for non-standard actions. For example, to open the Utilities menu, you simply hold down `CTRL` and `ALT` (orange) with your left palm and then press U with your right palm (which intuitively means Utilities). Your left palm hardly moves, acting as a modifier in this case. 
+The key combinations in Vibranium are designed to minimize palm travel for non-standard actions. For example, to open the Utilities menu, you simply hold down `CTRL` and `ALT` (orange) with your left palm and then press U with your right palm (which intuitively means Utilities). Your left palm hardly moves, acting as a modifier in this case. 
 
 Alternatively, you can visualize the areas designated for each palm:
 
