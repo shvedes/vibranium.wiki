@@ -27,16 +27,19 @@ You can configure basic input options. This includes keyboard settings (no layou
 
 > [!NOTE] 
 > **Repeat Delay**
+>
 > Determines how long you need to hold down a key before it starts repeating.  
 > A shorter delay makes key repeats begin faster, while a longer delay prevents accidental repeats.
 
 > [!NOTE]
 > **Repeat Rate**
+>
 > Controls how quickly a key repeats after the delay.  
 > A higher rate means characters will appear faster when holding a key down, useful for navigation or text editing.
 
 > [!NOTE]
 > **Touchpad Options**
+>
 > Vibranium automatically detects the touchpad and displays the corresponding menu only when it is present.  
 > If you are configuring the touchpad on a laptop, do not confuse the settings from the main menu with the touchpad submenu.  
 > The options from the main menu apply to an external mouse.
@@ -67,6 +70,7 @@ When it comes to appearance, you can customize:
 
 > [!NOTE]
 > **Smart Gaps**
+>
 > *Smart Gaps* automatically remove outer gaps when only one window is open on a workspace.  
 > This helps maximize screen space while keeping your layout clean when multiple windows are open.
 
@@ -82,17 +86,20 @@ Here you can configure more low-level settings, which you will most likely not t
 
 > [!NOTE]
 > **Variable Refresh Rate**
+>
 > Enables adaptive refresh rate for supported monitors.
 > This allows the display to dynamically match its refresh rate to the current frame rate, 
 > reducing tearing and stuttering during gameplay or video playback.
 
 > [!NOTE]
 > **Variable Frame Rate**
+>
 > Allows applications to render at changing frame rates rather than a fixed one. 
 > This can improve performance and reduce resource usage, but may cause inconsistencies when recording or streaming.
 
 > [!NOTE]
 > **Direct Scanout**
+>
 > Lets a fullscreen window bypass the compositor entirely, sending its contents directly to the display.  
 > This reduces latency and improves performance, especially for games or video playback, 
 > but may cause minor visual artifacts. Disable if that's the case.
@@ -112,6 +119,7 @@ You can customize it to your liking:
 
 > [!NOTE]
 > **Album Art**
+>
 > In case of web-based player (e.g. Spotify) the album art will be downloaded from
 > the web, which will take some time (it is highly depends on your network speed).
 > If the player if offline (e.g. MPD) - action will be instant
@@ -201,6 +209,7 @@ Here you can configure:
 
 > [!NOTE]
 > **Auto Select**
+>
 > When Auto Select is true, the filtering logic will work in such a way that if only one entry remains after filtering,
 > it will be selected automatically. This can greatly speed up navigation through the menu/app launcher, but may seem unusual at first.
 
@@ -214,6 +223,7 @@ You can configure:
 
 > [!NOTE]
 > **Respect Power Profile**
+>
 > This is a rather interesting option. When it is true, processes such as wallpaper caching (see above),
 > some compositor effects (e.g. blur), and others will be disabled/suspended when the current power profile is set to powersave. 
 

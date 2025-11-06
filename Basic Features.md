@@ -78,17 +78,20 @@ Now let’s move on to *Advanced*. Here you can choose:
 
 > [!NOTE]
 > **What are CFR and VFR?**
+>
 > - **CFR (Constant Frame Rate)**: Records at a steady rate (e.g., a solid 60 FPS). Best for editing and highly compatible.  
 > - **VFR (Variable Frame Rate)**: Adjusts the frame rate dynamically to match performance. More efficient for direct recording but can cause sync issues in some editors.
 
 > [!NOTE]
 > **Flash Effect**
+>
 > One of Vibranium’s visual touches is the flash effect. It briefly flashes the screen when a fullscreen screenshot is taken or when video recording starts or stops.  
 > This works at the color management level (a Wayland feature), so you won’t see those flashes in the recorded video or screenshot.  
 > This option is unavailable when animations are disabled.
 
 > [!NOTE]
 > **In-Game FPS**
+>
 > Vibranium has a built-in window rule with a fairly broad regex pattern that detects as many game windows (titles/classes) as possible, applying the `game` tag to them.  
 > When this option is enabled and you start recording while a tagged game window is active, 
 > Vibranium automatically switches to a higher recording FPS (default is 60).
@@ -122,15 +125,18 @@ In this section, you can configure some settings for the *Color Picker*:
 
 > [!NOTE]
 > **Live preview**
+>
 > If true, the HEX color of the pixel under the cursor will be displayed when *Color Picker* is launched
 
 > [!NOTE]
 > **Sensitivity**
+>
 > If true, the cursor sensitivity will be reduced when Color Picker is launched.
 > This can be useful when you have high default sensitivity or a HiDPI monitor and need to select a specific pixel precisely.
 
 > [!NOTE]
 > **Live preview**
+>
 > If true, a small square in the color of the selected pixel will be drawn in the body of the notification. 
 > Depends on imagemagick, which is installed by default.
 
