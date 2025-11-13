@@ -1,7 +1,7 @@
 # Vibranium
 
 **Vibranium** is an Arch Linux configuration, which aims to provide beautiful-looking set of configs and themes,
-while being very customizable and very fast. It provides a set of overlay-based menus (rofi) where you can configure almost 
+while being very customizable and very fast. It provides a set of overlay-based menus (rofi) where you can configure almost
 every aspect of your typical desktop usage: appearance of the WM & status bar, general behavior, like package management
 or how certain things work together.
 
@@ -9,7 +9,7 @@ Vibranium never tried to be an OS and never will. Vibranium **is** a set of dotf
 I do not provide any ISO images and again, never will.
 
 While the internal structure is pretty heavy and sometimes unreasonable complicated, Vibranium is lightweight by design, yet still very robust.
-You won't find some useless services on startup, as well as unused services. For example, if you decide to completely disable OSD notifications - 
+You won't find some useless services on startup, as well as unused services. For example, if you decide to completely disable OSD notifications -
 the entire service will be disabled and not just suppresed.
 By default, it comes with a minimial set of applications, which includes:
 
@@ -26,7 +26,7 @@ By default, it comes with a minimial set of applications, which includes:
 
 After installation, the set of applications will look something like [this](https://github.com/user-attachments/assets/521c1f5e-f9ae-4cb9-903a-b5b2b2d6eeca)
 
-In addition to the GUI applications mentioned above, Vibranium includes basic functionality such as screenshotting, 
+In addition to the GUI applications mentioned above, Vibranium includes basic functionality such as screenshotting,
 screen recording, power profiles, clipboard manager, emoji picker, color picker and much, much more. All by default, OOTB.
 
 Vibranium comes with reasonable default settings and doesn’t dictate how you use your system: you can easily change keyboard shortcuts and general behavior to suit your workflow.
@@ -59,13 +59,23 @@ git clone https://github.com/shvedes/vibranium; cd vibranium
 
 After installation and reboot, make sure you chose `Hyprland (uwsm-managed)`.
 
-# To Do List
+# To Do
 
 As mentioned above, the goal at this point is to implement the functionality. Personally, for me, everything is practically ready, but only testing and user requests will reveal what needs to be implemented. The current list includes (the list will be updated):
 
-- Automatically configure Thunar when installing **Vibranium**, including custom actions
+### Current List
+
 - ~~Ability to use and save user wallpapers for each theme, not just those that come with **Vibranium**~~ Done
+- Automatically configure Thunar when installing **Vibranium**, including custom actions
 - Perhaps a preconfigured shell config? For all variants (bash, zsh, fish)
+- Personalized / Interactive installer. Allow user to choose:
+    - Automated installation (minimal) / Guided
+    - If Guided, go through:
+        - Profile: gaming/workstation/coding/default
+        - Allow to choose whether to modify sysctl options
+        - *You name it <sup>PRs are welcome</sup>*
+
+### Long-term / Low Priority
+
 - \[**low priority**\] A Go app that blocks suspend while a LAN IP is reachable (sleep inhibitor)
-- \[**low priority**\] Option to select system profile during installation (gaming, work, coding, entertainment)
 - \[**low priority**\] Use one of the [Fausto-Korpsvart's](https://github.com/Fausto-Korpsvart) themes as a template for automatic GTK Theme generation
