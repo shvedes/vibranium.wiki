@@ -74,6 +74,7 @@ As mentioned above, the goal at this point is to implement the functionality. Pe
         - Profile: gaming/workstation/coding/default
         - Allow to choose whether to modify sysctl options
         - *You name it <sup>(PRs are welcome)</sup>*
+- Universal function for generating config menu entries with auto-calculated spacing for clean ":" alignment
 
 ### Long-term / Low Priority
 
