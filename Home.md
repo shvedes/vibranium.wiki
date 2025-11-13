@@ -75,6 +75,7 @@ As mentioned above, the goal at this point is to implement the functionality. Pe
         - Allow to choose whether to modify sysctl options
         - *You name it <sup>(PRs are welcome)</sup>*
 - Universal function for generating config menu entries with auto-calculated spacing for clean ":" alignment
+- Refactor entire installation logic; make the `install.sh` simpler
 
 ### Long-term / Low Priority
 
