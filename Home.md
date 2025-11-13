@@ -73,7 +73,7 @@ As mentioned above, the goal at this point is to implement the functionality. Pe
     - If Guided, go through:
         - Profile: gaming/workstation/coding/default
         - Allow to choose whether to modify sysctl options
-        - *You name it <sup>PRs are welcome</sup>*
+        - *You name it <sup>(PRs are welcome)</sup>*
 
 ### Long-term / Low Priority
 
