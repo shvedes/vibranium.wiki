@@ -55,9 +55,7 @@ Here’s what the installer does:
 - Configures systemd overrides for specific services and enables required systemd units
 
 ```bash
-```
 curl -fsSL https://raw.githubusercontent.com/shvedes/vibranium/master/install.sh | bash
-```
 ```
 
 After installation and reboot, make sure you chose `Hyprland (uwsm-managed)`.
