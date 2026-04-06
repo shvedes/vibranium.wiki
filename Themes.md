@@ -1,5 +1,7 @@
 # Vibranium Themes
 
+![Themes](https://raw.githubusercontent.com/shvedes/vibranium/refs/heads/master/.github/media/themes.gif)
+
 Vibranium offers two types of themes: theme families and standalone themes. Theme families include multiple variations and are likely familiar to you. They include:
 
 - [**Tokyonight**](https://github.com/folke/tokyonight.nvim)
