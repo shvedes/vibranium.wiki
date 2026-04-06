@@ -1,5 +1,7 @@
 # Vibranium
 
+> There's no special meaning behind the project name. I just liked the way it sounded.
+
 **Vibranium** is an Arch Linux configuration, which aims to provide beautiful-looking set of configs and themes,
 while being very customizable and very fast. It provides a set of overlay-based menus (rofi) where you can configure almost
 every aspect of your typical desktop usage: appearance of the WM & status bar, general behavior, like package management
@@ -14,11 +16,12 @@ the entire service will be disabled and not just suppresed.
 By default, it comes with a minimial set of applications, which includes:
 
 - [**Image viewer**](https://sr.ht/~exec64/imv/)
-- [**File manager**](https://www.xfce.org/)
+- [**File manager**](https://docs.xfce.org/xfce/thunar/start)
 - [**Media player**](https://github.com/mpv-player/mpv)
-- [**Archive manager**](https://gitlab.gnome.org/GNOME/file-roller)
-- [**Document viewer**](https://pwmt.org/projects/zathura/)
+- [**Archive manager**](https://github.com/mate-desktop/engrampa)
+- [**Document / PDF / e-book / comic-book reader**](https://pwmt.org/projects/zathura/)
 - [**Terminal emulator**](https://github.com/ayosec/alacritty)
+- [**Image Annotator**](https://github.com/Satty-org/Satty)
 
 > [!NOTE]
 > Note that we're using a fork of alacritty with sixel support,
@@ -47,14 +50,14 @@ Here’s what the installer does:
 - Applies custom sysctl parameters (values differ for Desktop vs. Laptop)
 - Configures swap (values differ for Desktop vs. Laptop)
 - Detects the installed GPU and installs the appropriate drivers (testing needed)
-- Installs all necessary packages, icons, and themes
-- Generates default configuration files
+- Installs all necessary packages
+- Copies the default configuration files
 - Configures systemd overrides for specific services and enables required systemd units
 
 ```bash
-mkdir -p $HOME/.local/share; cd $HOME/.local/share
-git clone https://github.com/shvedes/vibranium; cd vibranium
-./install.sh
+```
+curl -fsSL https://raw.githubusercontent.com/shvedes/vibranium/master/install.sh | bash
+```
 ```
 
 After installation and reboot, make sure you chose `Hyprland (uwsm-managed)`.
@@ -66,18 +69,18 @@ As mentioned above, the goal at this point is to implement the functionality. Pe
 ### Current List
 
 - ~~Ability to use and save user wallpapers for each theme, not just those that come with **Vibranium**~~ Done
-- Automatically configure Thunar when installing **Vibranium**, including custom actions
-- Perhaps a preconfigured shell config? For all variants (bash, zsh, fish)
-- Personalized / Interactive installer. Allow user to choose:
-    - Automated installation (minimal) / Guided
-    - If Guided, go through:
-        - Profile: gaming/workstation/coding/default
-        - Allow to choose whether to modify sysctl options
-        - *You name it <sup>(PRs are welcome)</sup>*
-- Universal function for generating config menu entries with auto-calculated spacing for clean ":" alignment
-- Refactor entire installation logic; make the `install.sh` simpler
+- ~~Automatically configure Thunar when installing **Vibranium**, including custom actions~~ Done
+- ~~Perhaps a preconfigured shell config? For all variants (bash, zsh, fish)~~ Done (fish)
+- ~~Personalized / Interactive installer. Allow user to choose:~~ Not planned anymore
+    - ~~Automated installation (minimal) / Guided~~
+    - ~~If Guided, go through:~~
+        - ~~Profile: gaming/workstation/coding/default~~
+        - ~~Allow to choose whether to modify sysctl options~~
+        - ~~*You name it <sup>(PRs are welcome)</sup>*~~
+- ~~Universal function for generating config menu entries with auto-calculated spacing for clean ":" alignment~~ Done
+- ~~Refactor entire installation logic; make the `install.sh` simpler~~ Done
 
 ### Long-term / Low Priority
 
 - \[**low priority**\] A Go app that blocks suspend while a LAN IP is reachable (sleep inhibitor)
-- \[**low priority**\] Use one of the [Fausto-Korpsvart's](https://github.com/Fausto-Korpsvart) themes as a template for automatic GTK Theme generation
+- ~~\[**low priority**\] Use one of the [Fausto-Korpsvart's](https://github.com/Fausto-Korpsvart) themes as a template for automatic GTK Theme generation~~ Done via template mechanism
