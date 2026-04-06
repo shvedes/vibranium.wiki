@@ -105,10 +105,3 @@ Themes generated entirely from `colors-extended.toml`:
 * [Deep Forest](https://github.com/shvedes/vibranium/tree/master/themes/deep-forest)
 
 > After creating a theme, you can apply it from the Themes menu (Ctrl + Alt + T).
-
-## Screenshots
-
-See [THEMES.md](https://github.com/shvedes/vibranium/blob/master/.github/THEMES.md).
-
-> [!NOTE]
-> These screenshots are outdated. Vibranium now includes many more themes.
