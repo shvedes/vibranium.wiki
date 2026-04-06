@@ -89,16 +89,14 @@ LIGHT=false
 
 In addition to `theme.info`, the folder must include either `colors.toml` (see Omarchy examples) or, preferably, `colors-extended.toml`, which defines all theme colors.
 
-The `colors-extended.toml` example:
-[https://github.com/shvedes/vibranium/blob/master/themes/nightfox-nightfox/colors-extended.toml](https://github.com/shvedes/vibranium/blob/master/themes/nightfox-nightfox/colors-extended.toml)
+The `colors-extended.toml` example: [colors-extended.toml](https://github.com/shvedes/vibranium/blob/master/themes/nightfox-nightfox/colors-extended.toml)
 
 The folder should also contain a `backgrounds/` subdirectory with at least one background image.
 
 This is the minimum required for the theme to work across the Vibranium ecosystem.
 For more precise control, you can provide configuration files for specific applications. If present, these will take priority over generated templates.
 
-A complete example of a fully featured theme can be found here:
-[https://github.com/shvedes/vibranium/tree/master/themes/nightfox-nightfox](https://github.com/shvedes/vibranium/tree/master/themes/nightfox-nightfox)
+A complete example of a fully featured theme can be found here: [Nightfox](https://github.com/shvedes/vibranium/tree/master/themes/nightfox-nightfox)
 
 Themes generated entirely from `colors-extended.toml`:
 
