@@ -31,7 +31,7 @@ Two types of templates are supported:
 - Standard Omarchy-like `colors.toml` (mostly base16 colors)
 - `colors-extended.toml`, which supports a wider range of colors and shades
 
-The extended format allows you to create higher - quality themes using a single file.
+The extended format allows you to create higher-quality themes using a single file.
 
 The template parser used to generate application configs has been adapted for Vibranium and includes several quality-of-life improvements.
 In addition to basic syntax, placeholders can automatically adjust color parameters, convert to RGB, apply HEX opacity, and more.
@@ -44,7 +44,7 @@ This includes terminal colors, WM, Waybar, menus, dunst, and more.
 
 Qt and GTK themes are also fully generated to match the current theme. Yes, dynamic Qt and GTK theming.
 
-In addition to core components, themes are generated for third-party applications such as Obsidian.
+In addition to core components, themes are generated for third-party applications such as Obsidian\*.
 
 If a theme does not provide its own Neovim colorscheme, Vibranium generates one using templates.
 This is not ideal, especially with a basic `colors.toml`, but still better than the default Neovim theme.
@@ -56,10 +56,15 @@ Other applications with dynamically generated themes:
 
 Planned applications:
 
-- **Discord**\* (or Vesktop)
+- **Discord**\*\* (or Vesktop)
 - **Spotify** (Spicetify theme)
 
-> The current Omarchy implementation only supports base16 for Discord, which is too limited. Full support will require a custom theme implementation based on extended templates.
+> \* To apply the Vibranium theme in Obsidian, you must first have an existing vault.
+> Go to Obsidian Settings > Appearance and select the *Vibranium* theme from the dropdown menu.
+> If the theme is not listed, try switching to another theme and then back again.
+> This may indicate that the theme has not yet been generated from the template (for example, if the vault was just created).
+
+> \*\* The current Omarchy implementation only supports base16 for Discord, which is too limited. Full support will require a custom theme implementation based on extended templates.
 
 ### How To Create a Theme
 
