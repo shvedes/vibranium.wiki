@@ -82,3 +82,10 @@ As mentioned above, the goal at this point is to implement the functionality. Pe
 
 - \[**low priority**\] A Go app that blocks suspend while a LAN IP is reachable (sleep inhibitor)
 - ~~\[**low priority**\] Use one of the [Fausto-Korpsvart's](https://github.com/Fausto-Korpsvart) themes as a template for automatic GTK Theme generation~~ Done via template mechanism
+
+## Credits
+
+Thank you [Omarchy](https://github.com/basecamp/omarchy/) team & contributors for inspiration and learning reference.
+
+Thank you [Gracile](https://www.gracile.jp/) for your amazing wallpapers that became the base walls for the Nightfox family themes.
+I personally really, really, really like them. This visual style is baked into my soul. Thank you.
