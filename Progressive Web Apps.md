@@ -1,6 +1,6 @@
 # Overview
 
-> ***Vibranium > Install > PWA***
+> ***Vibranium Menu > Install > PWA***
 
 Vibranium allows you to install Progressive Web Apps (PWAs) for virtually any website.
 To install one, navigate to the menu above.
